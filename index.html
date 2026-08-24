@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madeira & Cia - Promoção de Aniversário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <div class="cabecalho">
+                <span class="icone">🪵</span>
+                <h1>Madeira & Cia</h1>
+                <p>Promoção de aniversário</p>
+            </div>
+
+            <div class="promocao">
+                <strong>Escolha a forma de pagamento e veja seu desconto.</strong>
+                <span>Depósito: 10% &nbsp; | &nbsp; Boleto: 8% &nbsp; | &nbsp; Cartão: 0%</span>
+            </div>
+
+            <form action="processa.php" method="POST">
+                <div class="campo">
+                    <label for="nome">Nome do cliente</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="valorCompra">Valor da compra</label>
+                    <input type="number" id="valorCompra" name="valorCompra"
+                           min="0.01" step="0.01" placeholder="0,00" required>
+                </div>
+
+                <div class="campo">
+                    <label for="formaPagamento">Forma de pagamento</label>
+                    <select id="formaPagamento" name="formaPagamento" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="deposito">Depósito</option>
+                        <option value="boleto">Boleto</option>
+                        <option value="cartaoCredito">Cartão de crédito</option>
+                    </select>
+                </div>
+
+                <button type="submit">Calcular desconto</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
